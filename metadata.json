@@ -1,0 +1,6 @@
+{
+  "name": "LEXUR Bulk Spreadsheet",
+  "description": "Bulk capacitor specification spreadsheet with 14-column Google Sheets copy-paste, Excel import/export with auto header mapping, resizable columns, drag-scroll selection, database view, and product details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
